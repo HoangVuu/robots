@@ -160,7 +160,6 @@ export function useRobotDashboard(): UseRobotDashboardReturn {
       }
 
       ws.current.onerror = (error) => {
-        console.error('🚨 WebSocket error:', error)
         setIsConnected(false)
       }
 

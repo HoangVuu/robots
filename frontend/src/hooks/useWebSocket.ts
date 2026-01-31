@@ -47,7 +47,6 @@ export function useWebSocket(url: string): UseWebSocketReturn {
       }
 
       ws.current.onerror = (error) => {
-        console.error('🚨 WebSocket error:', error)
         setIsConnected(false)
       }
 
